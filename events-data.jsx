@@ -1,5 +1,5 @@
 // events-data.jsx ? Auto-generated. Do not edit manually.
-// Last updated: 11/27/2026, 7:37:24 PM ET
+// Last updated: 11/28/2026, 6:06:16 PM ET
 
 const UPCOMING_EVENTS = [
   {
@@ -51,6 +51,16 @@ const UPCOMING_EVENTS = [
     "url": "https://www.signupgenius.com/go/4090449ADA928A5FC1-67827480-tyndall#/",
     "url2": "https://docs.google.com/document/d/1d6j1Mu-TeuK5TqBGiwWCny9lrzU1NDsJm0qJUrftEuM/edit?tab=t.0",
     "dateNote": ""
+  },
+  {
+    "title": "Hoggard Sleep in Heavenly Peace Bed Build",
+    "day": "10",
+    "mo": "APRIL",
+    "detail": "Assist Wilmington's SHP program by building beds for children in need.",
+    "spots": "300",
+    "url": "https://www.signupgenius.com/go/4090449ADA928A5FC1-67877372-hoggard",
+    "url2": "",
+    "dateNote": ""
   }
 ];
 
@@ -70,6 +80,14 @@ const RECURRING_EVENTS = [
     "spots": "10",
     "url": "https://www.signupgenius.com/go/4090449ADA928A5FC1-65222472-pine",
     "url2": ""
+  },
+  {
+    "title": "Sleep in Heavenly Peace Donations",
+    "dates": "Every Day 11/30-4/10",
+    "detail": "Donate money to reach Hoggard's SHP goal of $5000.",
+    "spots": "300",
+    "url": "https://shpbeds.org/chapter/nc-wilmington/",
+    "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-67877325-hoggard"
   }
 ];
 
