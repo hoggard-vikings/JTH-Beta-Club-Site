@@ -232,7 +232,7 @@ function Shell({ children, page, setPage, fonts, yellow = '#FFD140' }) {
           borderBottom: `2px solid ${navy}`,
           position: 'sticky', top: 0, background: 'var(--bg)', zIndex: 50,
         }}>
-          <button onClick={() => setPage('home')} style={{ all: 'unset', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 12 }}>
+          <button data-snow="logo" onClick={() => setPage('home')} style={{ all: 'unset', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 12 }}>
             {!logoErr ? (
               <img
                 src="https://res.cloudinary.com/dbc9mudek/image/upload/v1785864285/betaclublogo_gvd8f8.png"
@@ -347,7 +347,7 @@ function Shell({ children, page, setPage, fonts, yellow = '#FFD140' }) {
         {children}
 
         {/* ---- FOOTER ---- */}
-        <footer style={{
+        <footer data-snow="footer" style={{
           marginTop: mobile ? 64 : 96,
           background: navy, color: '#fff',
           padding: mobile ? '40px 20px 24px' : '56px 48px 32px',

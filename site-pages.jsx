@@ -99,7 +99,7 @@ function HomePage({ fonts, setPage }) {
                 <div style={{ fontSize: mobile ? 12 : 14, lineHeight: 1.35, color: navy, fontWeight: 600 }}>{UPCOMING_EVENTS[0].title} · {UPCOMING_EVENTS[0].mo.charAt(0).toUpperCase() + UPCOMING_EVENTS[0].mo.slice(1).toLowerCase()} {UPCOMING_EVENTS[0].day}</div>
               </Sticker>
             )}
-            <div style={{
+            <div data-snow="box" style={{
               background: yellow, border: `2.5px solid ${navy}`,
               boxShadow: `10px 10px 0 ${navy}`,
               display: 'flex', flexDirection: 'column', alignItems: 'center',
