@@ -73,6 +73,7 @@ function HomePage({ fonts, setPage }) {
   return (
     <main style={{ overflowX: 'hidden' }}>
       {/* HERO */}
+      {window.NHS_WINTER && window.HeroFestive ? <HeroFestive fonts={fonts} setPage={setPage} /> : (
       <section style={{ position: 'relative', padding: mobile ? '48px 20px 40px' : '80px 48px 64px', borderBottom: `2px solid ${navy}` }}>
         <div style={{ display: 'grid', gridTemplateColumns: mobile ? '1fr' : '1.4fr 1fr', gap: mobile ? 32 : 56, alignItems: 'start' }}>
           <div>
@@ -135,6 +136,7 @@ function HomePage({ fonts, setPage }) {
           </div>
         </div>
       </section>
+      )}
 
 
       {/* PHOTO COLLAGE */}

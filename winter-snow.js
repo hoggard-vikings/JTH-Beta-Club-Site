@@ -1,17 +1,19 @@
 // Seasonal winter snow for the JTH Beta Club site. Plain JS, no dependencies, independent of the React app.
 // Runs Nov 15 - Feb 28 on its own. To force it: add ?snow=on to the URL (?snow=off hides it).
 // To turn off for good: set WINTER_SNOW_ENABLED to false, or delete the winter-snow.js <script> tag in index.html.
+// This script also switches the festive home hero (festive-hero.jsx) via window.NHS_WINTER.
 // It anchors to inert data-snow markers in the page: "logo" (header), "box" (home sign-up box), "footer" (snowman).
 (function () {
   'use strict';
 
   var WINTER_SNOW_ENABLED = true;
-  if (!WINTER_SNOW_ENABLED) return;
 
   var override = /[?&]snow=(on|off)\b/.exec(window.location.search);
   var now0 = new Date(), month = now0.getMonth(), dayOfMonth = now0.getDate();
   var inSeason = month === 11 || month === 0 || month === 1 || (month === 10 && dayOfMonth >= 15);
-  if (override ? override[1] === 'off' : !inSeason) return;
+  // The festive home hero (festive-hero.jsx) reads this flag, so one switch controls the whole winter theme.
+  window.NHS_WINTER = WINTER_SNOW_ENABLED && (override ? override[1] === 'on' : inSeason);
+  if (!window.NHS_WINTER) return;
 
   var NS = 'http://www.w3.org/2000/svg';
   var EDGE = '#b4c1d1';
