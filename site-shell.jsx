@@ -394,7 +394,7 @@ function Shell({ children, page, setPage, fonts, yellow = '#FFD140' }) {
             justifyContent: 'space-between',
             fontSize: 12, color: 'rgba(255,255,255,.5)',
           }}>
-            <span>© {new Date().getFullYear()} JTH Beta Club · National Beta Chapter</span>
+            <span>© {new Date().getFullYear()} JTH Beta Club · National Beta Chapter · <button onClick={() => setPage('privacy')} style={{ all: 'unset', cursor: 'pointer', textDecoration: 'underline' }}>Privacy</button></span>
             {cwdErr ? (
               <a href="https://clymerwebdesign.com" target="_blank" rel="noopener noreferrer" style={{ color: 'rgba(255,255,255,.5)', textDecoration: 'none', fontSize: 12 }}>Climer Web Design</a>
             ) : (

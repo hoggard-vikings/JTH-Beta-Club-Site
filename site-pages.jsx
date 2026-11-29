@@ -414,7 +414,7 @@ function SignupPage({ fonts }) {
 }
 
 // =============================================================== REQUEST VOLUNTEERS
-function VolunteersPage({ fonts }) {
+function VolunteersPage({ fonts, setPage }) {
   const navy = '#04294e';
   const yellow = '#FFD140';
   const mobile = useMobile();
@@ -429,6 +429,9 @@ function VolunteersPage({ fonts }) {
       </h1>
       <p style={{ fontSize: mobile ? 16 : 19, lineHeight: 1.5, maxWidth: 760, margin: mobile ? '0 0 36px' : '0 0 56px', fontWeight: 500 }}>
         Nonprofits, schools, and community orgs across the Wilmington area. Tell us what you need and our community outreach coordinators will be in touch within 24-72 hours.
+      </p>
+      <p style={{ fontSize: 13, lineHeight: 1.5, maxWidth: 760, margin: mobile ? '-20px 0 28px' : '-36px 0 40px', fontWeight: 500, opacity: .7 }}>
+        This form is a Google Form. The contact and event details you enter go to our officers and advisors so we can follow up. See our <button onClick={() => setPage('privacy')} style={{ all: 'unset', cursor: 'pointer', textDecoration: 'underline' }}>privacy page</button>.
       </p>
 
       <div style={{ border: `2.5px solid ${navy}`, background: '#fff', boxShadow: `10px 10px 0 ${yellow}` }}>
