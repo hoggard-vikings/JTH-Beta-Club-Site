@@ -119,9 +119,6 @@ function HeroFestive({ fonts, setPage }) {
 
   return (
     <section style={{ position: 'relative', background: navy, color: '#ffffff', overflow: 'hidden' }}>
-      {/* gold glow behind the sign-up box */}
-      <div aria-hidden="true" style={{ position: 'absolute', right: -120, top: 120, width: 900, height: 700, background: 'radial-gradient(closest-side, rgba(255,200,61,.22), rgba(255,200,61,0))', pointerEvents: 'none' }} />
-
       {/* drifting snowflakes */}
       <svg aria-hidden="true" viewBox="0 0 1440 860" preserveAspectRatio="xMidYMin slice" style={{ position: 'absolute', left: 0, top: 0, width: '100%', height: '100%', pointerEvents: 'none' }}>
         {NBC_FLAKES.map(([x, y, r, o, d], i) => (
