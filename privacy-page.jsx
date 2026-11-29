@@ -37,12 +37,6 @@ function PrivacyPage({ fonts }) {
       ],
     },
     {
-      t: 'AI',
-      body: [
-        'This site does not use AI to collect, analyze, or make decisions about your information.',
-      ],
-    },
-    {
       t: 'Officer names and photos',
       body: [
         'The Leadership page shows our officers’ names, titles, and photos. They are published with the officers’ permission.',
