@@ -1,5 +1,5 @@
 // events-data.jsx ? Auto-generated. Do not edit manually.
-// Last updated: 12/3/2026, 3:08:35 PM ET
+// Last updated: 12/3/2026, 3:10:44 PM ET
 
 const UPCOMING_EVENTS = [
   {
@@ -81,16 +81,6 @@ const UPCOMING_EVENTS = [
     "url": "https://www.signupgenius.com/go/4090449ADA928A5FC1-67877372-hoggard",
     "url2": "",
     "dateNote": ""
-  },
-  {
-    "title": "Hoggard Helping Hearts Fall semester donation drive",
-    "day": "",
-    "mo": "ALL OF DECEMBER",
-    "detail": "Bring donation items from Hoggard Helping Hearts Donation sign up list for 2 hours of service time for $20 in donations",
-    "spots": "600",
-    "url": "https://www.signupgenius.com/go/10C0845AFAA2CA0FFC34-68001012-hoggard",
-    "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-68052880-hoggard",
-    "dateNote": ""
   }
 ];
 
@@ -118,6 +108,14 @@ const RECURRING_EVENTS = [
     "spots": "70",
     "url": "https://give.shpbeds.org/page/FUNPHJFNKTG?sharingVendor=more",
     "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-67877325-hoggard"
+  },
+  {
+    "title": "Hoggard Helping Hearts Fall semester donation drive",
+    "dates": "All of December",
+    "detail": "Bring donation items from Hoggard Helping Hearts Donation sign up list for 2 hours of service time for $20 in donations",
+    "spots": "600",
+    "url": "https://www.signupgenius.com/go/10C0845AFAA2CA0FFC34-68001012-hoggard",
+    "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-68052880-hoggard"
   }
 ];
 
