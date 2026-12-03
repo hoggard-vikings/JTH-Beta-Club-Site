@@ -1,5 +1,5 @@
 // events-data.jsx ? Auto-generated. Do not edit manually.
-// Last updated: 12/3/2026, 10:06:02 AM ET
+// Last updated: 12/3/2026, 10:10:10 AM ET
 
 const UPCOMING_EVENTS = [
   {
@@ -76,8 +76,8 @@ const UPCOMING_EVENTS = [
     "title": "Hoggard Sleep in Heavenly Peace Bed Build",
     "day": "10",
     "mo": "APRIL",
-    "detail": "Support Wilmington's SHP program by building beds for children in need.",
-    "spots": "300",
+    "detail": "Support Hoggard's SHP program by building beds for children in need.",
+    "spots": "70",
     "url": "https://www.signupgenius.com/go/4090449ADA928A5FC1-67877372-hoggard",
     "url2": "",
     "dateNote": ""
