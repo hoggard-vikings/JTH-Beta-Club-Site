@@ -1,5 +1,5 @@
 // events-data.jsx ? Auto-generated. Do not edit manually.
-// Last updated: 12/3/2026, 10:03:30 AM ET
+// Last updated: 12/3/2026, 10:06:02 AM ET
 
 const UPCOMING_EVENTS = [
   {
@@ -105,7 +105,7 @@ const RECURRING_EVENTS = [
     "title": "Sleep in Heavenly Peace Donations",
     "dates": "Every Day 11/30-4/10",
     "detail": "Donate money to reach Hoggard's SHP goal of $5000.",
-    "spots": "300",
+    "spots": "70",
     "url": "https://give.shpbeds.org/page/FUNPHJFNKTG?sharingVendor=more",
     "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-67877325-hoggard"
   }
