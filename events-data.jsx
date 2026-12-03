@@ -1,5 +1,5 @@
 // events-data.jsx ? Auto-generated. Do not edit manually.
-// Last updated: 11/28/2026, 6:08:41 PM ET
+// Last updated: 12/3/2026, 10:03:30 AM ET
 
 const UPCOMING_EVENTS = [
   {
@@ -53,6 +53,26 @@ const UPCOMING_EVENTS = [
     "dateNote": ""
   },
   {
+    "title": "Alliance for Cape Fear Trees",
+    "day": "19",
+    "mo": "DECEMBER",
+    "detail": "We need 10 volunteers to help people bring trees back to their car and 3 volunteers to help at the kids craft table. ",
+    "spots": "13",
+    "url": "https://www.google.com/url?q=https://allianceforcapefeartrees.app.neoncrm.com/forms/volunteer?opportunityId%3D68&sa=D&source=editors&ust=1796309981206184&usg=AOvVaw0XTStm8mDar9hkbrd3wp5v",
+    "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-68033480-alliance",
+    "dateNote": ""
+  },
+  {
+    "title": "Communities In Schools of Cape Fear ",
+    "day": "31, 1",
+    "mo": "DECEMBER",
+    "detail": "Handing out t shirts on new years day and dressing as Artic Animals for the Plunge",
+    "spots": "31st(5),1st(15)",
+    "url": "",
+    "url2": "",
+    "dateNote": ""
+  },
+  {
     "title": "Hoggard Sleep in Heavenly Peace Bed Build",
     "day": "10",
     "mo": "APRIL",
@@ -86,7 +106,7 @@ const RECURRING_EVENTS = [
     "dates": "Every Day 11/30-4/10",
     "detail": "Donate money to reach Hoggard's SHP goal of $5000.",
     "spots": "300",
-    "url": "https://shpbeds.org/chapter/nc-wilmington/",
+    "url": "https://give.shpbeds.org/page/FUNPHJFNKTG?sharingVendor=more",
     "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-67877325-hoggard"
   }
 ];
