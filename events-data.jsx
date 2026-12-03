@@ -1,5 +1,5 @@
 // events-data.jsx ? Auto-generated. Do not edit manually.
-// Last updated: 12/3/2026, 10:10:10 AM ET
+// Last updated: 12/3/2026, 3:08:35 PM ET
 
 const UPCOMING_EVENTS = [
   {
@@ -68,7 +68,7 @@ const UPCOMING_EVENTS = [
     "mo": "DECEMBER",
     "detail": "Handing out t shirts on new years day and dressing as Artic Animals for the Plunge",
     "spots": "31st(5),1st(15)",
-    "url": "",
+    "url": "https://www.signupgenius.com/go/4090549A4AE28A2FA7-68041164-wrightsville",
     "url2": "",
     "dateNote": ""
   },
@@ -80,6 +80,16 @@ const UPCOMING_EVENTS = [
     "spots": "70",
     "url": "https://www.signupgenius.com/go/4090449ADA928A5FC1-67877372-hoggard",
     "url2": "",
+    "dateNote": ""
+  },
+  {
+    "title": "Hoggard Helping Hearts Fall semester donation drive",
+    "day": "",
+    "mo": "ALL OF DECEMBER",
+    "detail": "Bring donation items from Hoggard Helping Hearts Donation sign up list for 2 hours of service time for $20 in donations",
+    "spots": "600",
+    "url": "https://www.signupgenius.com/go/10C0845AFAA2CA0FFC34-68001012-hoggard",
+    "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-68052880-hoggard",
     "dateNote": ""
   }
 ];
