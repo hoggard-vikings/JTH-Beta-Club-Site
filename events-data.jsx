@@ -1,17 +1,7 @@
 // events-data.jsx ? Auto-generated. Do not edit manually.
-// Last updated: 12/3/2026, 3:10:44 PM ET
+// Last updated: 12/3/2026, 10:10:10 PM ET
 
 const UPCOMING_EVENTS = [
-  {
-    "title": "Bradley Creek Snow Much Fun Night",
-    "day": "3",
-    "mo": "DECEMBER",
-    "detail": "Students will be working a station at our Snow Much Fun event (some examples include taking pictures for families, serving hot chocolate, serving cookies, flower bar sign-up, helping with ornament stations, letters to Santa, etc.)",
-    "spots": "25",
-    "url": "https://www.signupgenius.com/go/4090449ADA928A5FC1-67394282-bradely",
-    "url2": "",
-    "dateNote": ""
-  },
   {
     "title": "Wilmington Historic Half, 10K & 5K",
     "day": "5",
