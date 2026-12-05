@@ -1,5 +1,5 @@
 // events-data.jsx ? Auto-generated. Do not edit manually.
-// Last updated: 12/3/2026, 10:10:10 PM ET
+// Last updated: 12/5/2026, 3:32:00 PM ET
 
 const UPCOMING_EVENTS = [
   {
@@ -23,7 +23,7 @@ const UPCOMING_EVENTS = [
     "dateNote": ""
   },
   {
-    "title": "IRONMAN 70.3 North Carolina",
+    "title": "Toys for Tots Dashing Through the Glow Race",
     "day": "12",
     "mo": "DECEMBER",
     "detail": "Directional Volunteers and Water Aid Station Volunteers ",
@@ -59,7 +59,7 @@ const UPCOMING_EVENTS = [
     "detail": "Handing out t shirts on new years day and dressing as Artic Animals for the Plunge",
     "spots": "31st(5),1st(15)",
     "url": "https://www.signupgenius.com/go/4090549A4AE28A2FA7-68041164-wrightsville",
-    "url2": "",
+    "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-68034239-communities",
     "dateNote": ""
   },
   {
