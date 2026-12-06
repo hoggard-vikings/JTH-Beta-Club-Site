@@ -1,5 +1,5 @@
 // events-data.jsx ? Auto-generated. Do not edit manually.
-// Last updated: 12/5/2026, 3:32:00 PM ET
+// Last updated: 12/6/2026, 12:10:54 PM ET
 
 const UPCOMING_EVENTS = [
   {
@@ -75,14 +75,6 @@ const UPCOMING_EVENTS = [
 ];
 
 const RECURRING_EVENTS = [
-  {
-    "title": "Winter Park Optimist Christmas Tree Lot",
-    "dates": "Every Day 11/21 - 12/15",
-    "detail": "Cleaning tree lot, making wreaths, selling Christmas trees, etc. ",
-    "spots": "10",
-    "url": "https://www.signupgenius.com/go/4090449ADA928A5FC1-67499078-winter",
-    "url2": ""
-  },
   {
     "title": "Pine Valley Methodist Church 49ers",
     "dates": "Every 3rd Tuesday",
