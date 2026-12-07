@@ -1,5 +1,5 @@
 // events-data.jsx ? Auto-generated. Do not edit manually.
-// Last updated: 12/6/2026, 11:00:39 PM ET
+// Last updated: 12/7/2026, 3:50:25 PM ET
 
 const UPCOMING_EVENTS = [
   {
@@ -40,6 +40,16 @@ const UPCOMING_EVENTS = [
     "spots": "31st(5),1st(15)",
     "url": "https://www.signupgenius.com/go/4090549A4AE28A2FA7-68041164-wrightsville",
     "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-68034239-communities",
+    "dateNote": ""
+  },
+  {
+    "title": "Go Time Race Company",
+    "day": "2",
+    "mo": "JANUARY",
+    "detail": "Cheer, direct, and hand out water",
+    "spots": "20",
+    "url": "https://runsignup.com/Race/Volunteer/NC/CarolinaBeach/CarolinaBeachStateParkTrailRace",
+    "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-68163468-gotime",
     "dateNote": ""
   },
   {
