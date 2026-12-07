@@ -1,27 +1,7 @@
 // events-data.jsx ? Auto-generated. Do not edit manually.
-// Last updated: 12/6/2026, 12:10:54 PM ET
+// Last updated: 12/6/2026, 11:00:39 PM ET
 
 const UPCOMING_EVENTS = [
-  {
-    "title": "Wilmington Historic Half, 10K & 5K",
-    "day": "5",
-    "mo": "DECEMBER",
-    "detail": "Handing out water/Gatorade at aid stations, finish line help, along the course cheering ",
-    "spots": "20",
-    "url": "https://runsignup.com/Race/Volunteer/NC/Wilmington/RunHistoricWilmington",
-    "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-66446583-wilmington",
-    "dateNote": ""
-  },
-  {
-    "title": "YMCA ",
-    "day": "6",
-    "mo": "DECEMBER",
-    "detail": "Directing runners, working at the finish line handing out medals, working at water stations. ",
-    "spots": "60",
-    "url": "https://ymcasenc.volunteermatters.org/project-catalog/62",
-    "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-67240696-ymca",
-    "dateNote": ""
-  },
   {
     "title": "Toys for Tots Dashing Through the Glow Race",
     "day": "12",
