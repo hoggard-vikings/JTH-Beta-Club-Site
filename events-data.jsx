@@ -1,5 +1,5 @@
 // events-data.jsx ? Auto-generated. Do not edit manually.
-// Last updated: 12/7/2026, 3:50:25 PM ET
+// Last updated: 12/8/2026, 1:43:48 PM ET
 
 const UPCOMING_EVENTS = [
   {
@@ -10,6 +10,16 @@ const UPCOMING_EVENTS = [
     "spots": "30",
     "url": "https://runsignup.com/Race/Volunteer/NC/Wilmington/WilmingtonDashingThruTheGlow",
     "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-67778722-ironman",
+    "dateNote": ""
+  },
+  {
+    "title": "Southside Baptist Church Christmas Night",
+    "day": "12",
+    "mo": "DECEMBER",
+    "detail": "Helping facilitate activities ",
+    "spots": "10",
+    "url": "https://www.signupgenius.com/go/4090449ADA928A5FC1-68199228-southside",
+    "url2": "",
     "dateNote": ""
   },
   {
