@@ -1,5 +1,5 @@
 // events-data.jsx ? Auto-generated. Do not edit manually.
-// Last updated: 12/13/2026, 9:28:52 PM ET
+// Last updated: 12/17/2026, 11:09:07 AM ET
 
 const UPCOMING_EVENTS = [
   {
@@ -40,6 +40,16 @@ const UPCOMING_EVENTS = [
     "spots": "20",
     "url": "https://runsignup.com/Race/Volunteer/NC/CarolinaBeach/CarolinaBeachStateParkTrailRace",
     "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-68163468-gotime",
+    "dateNote": ""
+  },
+  {
+    "title": "Alliance for Cape Fear Trees",
+    "day": "23, 24",
+    "mo": "JANUARY",
+    "detail": "Planting trees!",
+    "spots": "50",
+    "url": "https://allianceforcapefeartrees.app.neoncrm.com/forms/volunteer?opportunityId=67",
+    "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-68396565-alliance",
     "dateNote": ""
   },
   {
