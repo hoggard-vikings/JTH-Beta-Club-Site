@@ -1,27 +1,7 @@
 // events-data.jsx ? Auto-generated. Do not edit manually.
-// Last updated: 12/17/2026, 11:09:07 AM ET
+// Last updated: 12/26/2026, 3:20:28 PM ET
 
 const UPCOMING_EVENTS = [
-  {
-    "title": "Tyndall Christmas Cookie Event to benefit Paws 4 People",
-    "day": "18, 19",
-    "mo": "DECEMBER",
-    "detail": "Bring Donation items from Paws 4 People Donation list 2 hours of service time for $20 in donations",
-    "spots": "300",
-    "url": "https://www.signupgenius.com/go/4090449ADA928A5FC1-67827480-tyndall#/",
-    "url2": "https://docs.google.com/document/d/1d6j1Mu-TeuK5TqBGiwWCny9lrzU1NDsJm0qJUrftEuM/edit?tab=t.0",
-    "dateNote": ""
-  },
-  {
-    "title": "Alliance for Cape Fear Trees",
-    "day": "19",
-    "mo": "DECEMBER",
-    "detail": "We need 10 volunteers to help people bring trees back to their car and 3 volunteers to help at the kids craft table. ",
-    "spots": "13",
-    "url": "https://www.google.com/url?q=https://allianceforcapefeartrees.app.neoncrm.com/forms/volunteer?opportunityId%3D68&sa=D&source=editors&ust=1796309981206184&usg=AOvVaw0XTStm8mDar9hkbrd3wp5v",
-    "url2": "https://www.signupgenius.com/go/4090449ADA928A5FC1-68033480-alliance",
-    "dateNote": ""
-  },
   {
     "title": "Communities In Schools of Cape Fear ",
     "day": "31, 1",
